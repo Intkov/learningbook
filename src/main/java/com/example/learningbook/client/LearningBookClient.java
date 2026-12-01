@@ -32,6 +32,9 @@ public class LearningBookClient implements ClientModInitializer {
             com.example.learningbook.client.render.AstralJellyfishModel.LAYER, com.example.learningbook.client.render.AstralJellyfishModel::getTexturedModelData);
         net.fabricmc.fabric.api.client.rendering.v1.EntityModelLayerRegistry.registerModelLayer(
             com.example.learningbook.client.render.AstralWispModel.LAYER, com.example.learningbook.client.render.AstralWispModel::getTexturedModelData);
+        net.fabricmc.fabric.api.client.rendering.v1.EntityModelLayerRegistry.registerModelLayer(
+            com.example.learningbook.client.render.StarCarpModel.LAYER, com.example.learningbook.client.render.StarCarpModel::getTexturedModelData);
+        EntityRendererRegistry.register(LearningBookMod.STAR_CARP, com.example.learningbook.client.render.StarCarpRenderer::new);
         EntityRendererRegistry.register(LearningBookMod.ASTRAL_WISP, com.example.learningbook.client.render.AstralWispRenderer::new);
         EntityRendererRegistry.register(LearningBookMod.ASTRAL_JELLYFISH, com.example.learningbook.client.render.AstralJellyfishRenderer::new);
 

@@ -41,7 +41,14 @@
     "axolotls": [],
     "underground_water_creature": [],
     "water_creature": [],
-    "water_ambient": [],
+    "water_ambient": [
+      {
+        "type": "learningbook:star_carp",
+        "weight": 20,
+        "minCount": 3,
+        "maxCount": 5
+      }
+    ],
     "misc": []
   },
   "spawn_costs": {},

@@ -77,6 +77,8 @@
  "entity.learningbook.astral_jellyfish": "Астральная медуза",
  "item.learningbook.astral_wisp_spawn_egg": "Яйцо призыва духа-светлячка",
  "entity.learningbook.astral_wisp": "Дух-светлячок",
+ "item.learningbook.star_carp_spawn_egg": "Яйцо призыва звёздного карпа",
+ "entity.learningbook.star_carp": "Звёздный карп",
  "entity.learningbook.crystal_arrow": "Кристальная стрела",
  "enchantment.learningbook.weak_vampirism": "Слабый вампиризм",
  "advancement.learningbook.root.title": "Книга изучений",

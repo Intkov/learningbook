@@ -105,6 +105,7 @@ public class StudyDetailScreen extends Screen {
         g.fill(this.px - 2, this.py - 2, this.px + this.pw + 2, this.py + this.ph + 2, this.accent());
         g.drawTexture(this.bg(), this.px, this.py, this.pw, this.ph, 0.0f, 0.0f, 256, 256, 256, 256);
         g.fill(this.px, this.py, this.px + this.pw, this.py + this.ph, 0xAA000000);
+        AnimatedBackground.draw(g, this.bg(), this.px, this.py, this.pw, this.ph);
         g.drawCenteredTextWithShadow(this.textRenderer, this.title, this.width / 2, this.py + 12, 0xFFE87A);
         g.drawCenteredTextWithShadow(this.textRenderer, Text.translatable("gui.learningbook.back"), this.width / 2, this.py + this.ph - 10, 0x888888);
 

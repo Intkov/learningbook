@@ -34,6 +34,15 @@ public class LearningBookClient implements ClientModInitializer {
             com.example.learningbook.client.render.AstralWispModel.LAYER, com.example.learningbook.client.render.AstralWispModel::getTexturedModelData);
         net.fabricmc.fabric.api.client.rendering.v1.EntityModelLayerRegistry.registerModelLayer(
             com.example.learningbook.client.render.StarCarpModel.LAYER, com.example.learningbook.client.render.StarCarpModel::getTexturedModelData);
+        net.fabricmc.fabric.api.client.rendering.v1.EntityModelLayerRegistry.registerModelLayer(
+            com.example.learningbook.client.render.ShardWraithModel.LAYER, com.example.learningbook.client.render.ShardWraithModel::getTexturedModelData);
+        EntityRendererRegistry.register(LearningBookMod.SHARD_WRAITH, com.example.learningbook.client.render.ShardWraithRenderer::new);
+        net.fabricmc.fabric.api.client.rendering.v1.EntityModelLayerRegistry.registerModelLayer(
+            com.example.learningbook.client.render.AstralRayModel.LAYER, com.example.learningbook.client.render.AstralRayModel::getTexturedModelData);
+        EntityRendererRegistry.register(LearningBookMod.ASTRAL_RAY, com.example.learningbook.client.render.AstralRayRenderer::new);
+        net.fabricmc.fabric.api.client.rendering.v1.EntityModelLayerRegistry.registerModelLayer(
+            com.example.learningbook.client.render.CrystalKingModel.LAYER, com.example.learningbook.client.render.CrystalKingModel::getTexturedModelData);
+        EntityRendererRegistry.register(LearningBookMod.CRYSTAL_KING, com.example.learningbook.client.render.CrystalKingRenderer::new);
         EntityRendererRegistry.register(LearningBookMod.STAR_CARP, com.example.learningbook.client.render.StarCarpRenderer::new);
         EntityRendererRegistry.register(LearningBookMod.ASTRAL_WISP, com.example.learningbook.client.render.AstralWispRenderer::new);
         EntityRendererRegistry.register(LearningBookMod.ASTRAL_JELLYFISH, com.example.learningbook.client.render.AstralJellyfishRenderer::new);

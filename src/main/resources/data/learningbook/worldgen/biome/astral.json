@@ -21,6 +21,12 @@
         "weight": 60,
         "minCount": 1,
         "maxCount": 2
+      },
+      {
+        "type": "learningbook:shard_wraith",
+        "weight": 25,
+        "minCount": 1,
+        "maxCount": 1
       }
     ],
     "creature": [],
@@ -30,6 +36,12 @@
         "weight": 30,
         "minCount": 1,
         "maxCount": 3
+      },
+      {
+        "type": "learningbook:astral_ray",
+        "weight": 5,
+        "minCount": 1,
+        "maxCount": 1
       },
       {
         "type": "learningbook:astral_wisp",

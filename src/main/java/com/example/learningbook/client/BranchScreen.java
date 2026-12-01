@@ -141,6 +141,7 @@ public class BranchScreen extends Screen {
         g.fill(this.px - 2, this.py - 2, this.px + this.pw + 2, this.py + this.ph + 2, pg.edgeOn());
         g.drawTexture(pg.bg(), this.px, this.py, this.pw, this.ph, 0.0f, 0.0f, 256, 256, 256, 256);
         g.fill(this.px, this.py, this.px + this.pw, this.py + this.ph, 0x88000000);
+        AnimatedBackground.draw(g, pg.bg(), this.px, this.py, this.pw, this.ph);
         g.drawCenteredTextWithShadow(this.textRenderer, Text.translatable(pg.titleKey()), this.width / 2, this.py + 12, pg.branch() == Branch.SACRIFICE ? 0xFF6B7F : 0xFFE87A);
         g.drawCenteredTextWithShadow(this.textRenderer, Text.translatable("gui.learningbook.back"), this.width / 2, this.py + this.ph - 12, 0x888888);
         if (this.pages.size() > 1) {

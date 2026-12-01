@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "": {
+      "model": "learningbook:block/ritual_rune_block"
+    }
+  }
+}

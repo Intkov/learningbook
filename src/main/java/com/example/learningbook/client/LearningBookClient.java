@@ -1,0 +1,49 @@
+package com.example.learningbook.client;
+
+import com.example.learningbook.LearningBookMod;
+import com.example.learningbook.Research;
+import com.example.learningbook.client.render.CrystalArrowRenderer;
+import com.example.learningbook.client.render.AstralArcherRenderer;
+import com.example.learningbook.client.render.AstralStalkerRenderer;
+import net.fabricmc.api.ClientModInitializer;
+import net.fabricmc.fabric.api.blockrenderlayer.v1.BlockRenderLayerMap;
+import net.fabricmc.fabric.api.client.networking.v1.ClientPlayConnectionEvents;
+import net.fabricmc.fabric.api.client.networking.v1.ClientPlayNetworking;
+import net.fabricmc.fabric.api.client.rendering.v1.EntityRendererRegistry;
+import net.fabricmc.fabric.api.networking.v1.PacketByteBufs;
+import net.minecraft.client.MinecraftClient;
+import net.minecraft.client.item.ModelPredicateProviderRegistry;
+import net.minecraft.client.render.RenderLayer;
+import net.minecraft.client.render.block.entity.BlockEntityRendererFactories;
+import net.minecraft.network.PacketByteBuf;
+import net.minecraft.util.Identifier;
+
+public class LearningBookClient implements ClientModInitializer {
+    @Override
+    public void onInitializeClient() {
+        LearningBookMod.bookScreenOpener = () -> MinecraftClient.getInstance().setScreen(new LearningBookScreen());
+        BlockRenderLayerMap.INSTANCE.putBlock(LearningBookMod.ASTRAL_PORTAL, RenderLayer.getTranslucent());
+        BlockEntityRendererFactories.register(LearningBookMod.PORTAL_PEDESTAL_BE, PedestalRenderer::new);
+
+        EntityRendererRegistry.register(LearningBookMod.CRYSTAL_ARROW_ENTITY, CrystalArrowRenderer::new);
+        EntityRendererRegistry.register(LearningBookMod.ASTRAL_STALKER, AstralStalkerRenderer::new);
+        EntityRendererRegistry.register(LearningBookMod.ASTRAL_ARCHER, AstralArcherRenderer::new);
+
+        // Анимация натяжения кристального лука (как у ванильного).
+        ModelPredicateProviderRegistry.register(LearningBookMod.CRYSTAL_BOW, new Identifier("pull"), (stack, world, entity, seed) -> {
+            if (entity == null || entity.getActiveItem() != stack) {
+                return 0.0f;
+            }
+            return (float)(stack.getMaxUseTime() - entity.getItemUseTimeLeft()) / 20.0f;
+        });
+        ModelPredicateProviderRegistry.register(LearningBookMod.CRYSTAL_BOW, new Identifier("pulling"), (stack, world, entity, seed) ->
+            entity != null && entity.isUsingItem() && entity.getActiveItem() == stack ? 1.0f : 0.0f);
+
+        ClientPlayNetworking.registerGlobalReceiver(Research.SYNC, (client, handler, buf, responseSender) -> {
+            PacketByteBuf copy = PacketByteBufs.copy(buf);
+            client.execute(() -> ClientResearch.read(copy));
+        });
+        ClientPlayConnectionEvents.DISCONNECT.register((handler, client) -> ClientResearch.reset());
+        com.example.learningbook.altar.client.AltarClient.init();
+    }
+}

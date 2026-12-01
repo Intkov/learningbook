@@ -1,0 +1,12 @@
+{
+	"textures": { "portal": "learningbook:block/astral_portal", "particle": "learningbook:block/astral_portal" },
+	"elements": [
+		{
+			"from": [7, 0, 0], "to": [9, 16, 16],
+			"faces": {
+				"east": { "texture": "#portal", "uv": [0, 0, 16, 16] },
+				"west": { "texture": "#portal", "uv": [0, 0, 16, 16] }
+			}
+		}
+	]
+}

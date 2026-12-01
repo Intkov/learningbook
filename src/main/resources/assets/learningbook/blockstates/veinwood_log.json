@@ -1,0 +1,16 @@
+{
+  "variants": {
+    "axis=y": {
+      "model": "learningbook:block/veinwood_log"
+    },
+    "axis=x": {
+      "model": "learningbook:block/veinwood_log",
+      "x": 90,
+      "y": 90
+    },
+    "axis=z": {
+      "model": "learningbook:block/veinwood_log",
+      "x": 90
+    }
+  }
+}

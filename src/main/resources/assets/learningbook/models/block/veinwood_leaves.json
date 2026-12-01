@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/leaves",
+  "textures": {
+    "all": "learningbook:block/veinwood_leaves"
+  }
+}

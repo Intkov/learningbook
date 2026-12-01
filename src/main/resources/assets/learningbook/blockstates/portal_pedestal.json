@@ -1,0 +1,5 @@
+{
+	"variants": {
+		"": { "model": "learningbook:block/portal_pedestal" }
+	}
+}

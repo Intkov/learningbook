@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/cross",
+  "textures": {
+    "cross": "learningbook:block/veinwood_sapling"
+  }
+}

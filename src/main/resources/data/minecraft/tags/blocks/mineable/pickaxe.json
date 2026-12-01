@@ -1,0 +1,14 @@
+{
+  "replace": false,
+  "values": [
+    "learningbook:portal_pedestal",
+    "learningbook:meteorite",
+    "learningbook:star_core",
+    "learningbook:sacrifice_altar",
+    "learningbook:crystal_rock",
+    "learningbook:polished_crystal_rock",
+    "learningbook:ritual_rune_block",
+    "learningbook:attuned_crystal_rock",
+    "learningbook:crystal_cluster"
+  ]
+}

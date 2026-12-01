@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "PPP",
+    "PCP",
+    "PPP"
+  ],
+  "key": {
+    "P": {
+      "item": "learningbook:polished_crystal_rock"
+    },
+    "C": {
+      "item": "learningbook:resonance_crystal"
+    }
+  },
+  "result": {
+    "item": "learningbook:ritual_rune_block",
+    "count": 8
+  }
+}

@@ -1,0 +1,6 @@
+{
+	"variants": {
+		"axis=x": { "model": "learningbook:block/astral_portal_x" },
+		"axis=z": { "model": "learningbook:block/astral_portal_z" }
+	}
+}

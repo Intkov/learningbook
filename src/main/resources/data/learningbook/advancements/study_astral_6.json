@@ -1,0 +1,6 @@
+{
+	"criteria": {
+		"studied": { "trigger": "minecraft:impossible" }
+	},
+	"requirements": [["studied"]]
+}

@@ -1,0 +1,18 @@
+{
+  "variants": {
+    "": [
+      {
+        "model": "learningbook:block/crystal_rock_0",
+        "weight": 6
+      },
+      {
+        "model": "learningbook:block/crystal_rock_1",
+        "weight": 3
+      },
+      {
+        "model": "learningbook:block/crystal_rock_2",
+        "weight": 2
+      }
+    ]
+  }
+}

@@ -1,0 +1,28 @@
+{
+	"schemaVersion": 1,
+	"id": "learningbook",
+	"version": "${version}",
+	"name": "Learning Book",
+	"description": "Книга изучений: Астрал, Механизмы, Ритуалы, Боевые искусства и секретная глава «Искусство жертвоприношения».",
+	"authors": [],
+	"license": "All-Rights-Reserved",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"com.example.learningbook.LearningBookMod"
+		],
+		"client": [
+			"com.example.learningbook.client.LearningBookClient"
+		]
+	},
+	"depends": {
+		"fabricloader": ">=0.14.21",
+		"minecraft": "~1.20.1",
+		"java": ">=17",
+		"fabric-api": "*"
+	},
+	"mixins": [
+		"learningbook.mixins.json"
+	],
+	"icon": "assets/learningbook/icon.png"
+}

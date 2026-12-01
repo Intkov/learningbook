@@ -1,0 +1,19 @@
+{
+	"criteria": {
+		"entered": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": [
+					{
+						"condition": "minecraft:entity_properties",
+						"entity": "this",
+						"predicate": {
+							"location": { "structure": "learningbook:fallen_star" }
+						}
+					}
+				]
+			}
+		}
+	},
+	"requirements": [["entered"]]
+}

@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "CRC",
+    "PPP",
+    "PPP"
+  ],
+  "key": {
+    "C": {
+      "item": "learningbook:resonance_crystal"
+    },
+    "R": {
+      "item": "learningbook:ritual_rune_block"
+    },
+    "P": {
+      "item": "learningbook:polished_crystal_rock"
+    }
+  },
+  "result": {
+    "item": "learningbook:sacrifice_altar",
+    "count": 1
+  }
+}

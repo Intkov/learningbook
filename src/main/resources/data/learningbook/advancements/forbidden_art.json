@@ -1,0 +1,28 @@
+{
+  "parent": "learningbook:root",
+  "display": {
+    "icon": {
+      "item": "learningbook:crystal_sword"
+    },
+    "title": {
+      "translate": "advancement.learningbook.forbidden_art.title"
+    },
+    "description": {
+      "translate": "advancement.learningbook.forbidden_art.description"
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "opened": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "requirements": [
+    [
+      "opened"
+    ]
+  ]
+}

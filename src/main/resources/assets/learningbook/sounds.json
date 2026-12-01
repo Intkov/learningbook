@@ -1,0 +1,38 @@
+{
+  "altar_deposit": {
+    "subtitle": "subtitles.learningbook.altar_deposit",
+    "sounds": [
+      "learningbook:altar_deposit"
+    ]
+  },
+  "altar_withdraw": {
+    "subtitle": "subtitles.learningbook.altar_withdraw",
+    "sounds": [
+      "learningbook:altar_withdraw"
+    ]
+  },
+  "altar_tier_up": {
+    "subtitle": "subtitles.learningbook.altar_tier_up",
+    "sounds": [
+      "learningbook:altar_tier_up"
+    ]
+  },
+  "altar_ambient": {
+    "subtitle": "subtitles.learningbook.altar_ambient",
+    "sounds": [
+      "learningbook:altar_ambient"
+    ]
+  },
+  "altar_influence": {
+    "subtitle": "subtitles.learningbook.altar_influence",
+    "sounds": [
+      "learningbook:altar_influence"
+    ]
+  },
+  "soul_extract": {
+    "subtitle": "subtitles.learningbook.soul_extract",
+    "sounds": [
+      "learningbook:soul_extract"
+    ]
+  }
+}

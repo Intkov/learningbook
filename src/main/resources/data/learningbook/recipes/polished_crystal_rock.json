@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "RR",
+    "RR"
+  ],
+  "key": {
+    "R": {
+      "item": "learningbook:crystal_rock"
+    }
+  },
+  "result": {
+    "item": "learningbook:polished_crystal_rock",
+    "count": 4
+  }
+}

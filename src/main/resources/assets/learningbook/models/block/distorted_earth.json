@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/cube_bottom_top",
+  "textures": {
+    "top": "learningbook:block/distorted_earth_top",
+    "side": "learningbook:block/distorted_earth_side",
+    "bottom": "learningbook:block/distorted_earth_bottom"
+  }
+}

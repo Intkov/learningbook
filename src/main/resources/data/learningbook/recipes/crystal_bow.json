@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    " DT",
+    "S T",
+    " DT"
+  ],
+  "key": {
+    "D": {
+      "item": "learningbook:astral_dust"
+    },
+    "S": {
+      "item": "learningbook:astral_shard_5"
+    },
+    "T": {
+      "item": "minecraft:string"
+    }
+  },
+  "result": {
+    "item": "learningbook:crystal_bow",
+    "count": 1
+  }
+}

@@ -1,0 +1,6 @@
+{
+	"type": "learningbook:fallen_star",
+	"biomes": "#learningbook:has_fallen_star",
+	"step": "surface_structures",
+	"spawn_overrides": {}
+}

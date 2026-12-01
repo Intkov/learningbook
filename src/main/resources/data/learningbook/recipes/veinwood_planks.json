@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "learningbook:veinwood_log"
+    }
+  ],
+  "result": {
+    "item": "learningbook:veinwood_planks",
+    "count": 4
+  }
+}

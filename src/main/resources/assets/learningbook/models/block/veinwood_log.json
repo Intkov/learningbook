@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/cube_column",
+  "textures": {
+    "end": "learningbook:block/veinwood_log_top",
+    "side": "learningbook:block/veinwood_log"
+  }
+}

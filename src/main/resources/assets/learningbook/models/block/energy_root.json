@@ -1,0 +1,30 @@
+{
+  "textures": {
+    "root": "learningbook:block/energy_root",
+    "particle": "learningbook:block/energy_root"
+  },
+  "elements": [
+    {
+      "from": [
+        0,
+        0,
+        0
+      ],
+      "to": [
+        16,
+        0.5,
+        16
+      ],
+      "shade": false,
+      "faces": {
+        "up": {
+          "texture": "#root",
+          "tintindex": -1
+        },
+        "down": {
+          "texture": "#root"
+        }
+      }
+    }
+  ]
+}

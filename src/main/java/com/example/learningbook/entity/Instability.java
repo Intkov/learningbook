@@ -79,13 +79,13 @@ public final class Instability {
             world.spawnParticles(ParticleTypes.REVERSE_PORTAL, e.getX(), e.getBodyY(0.5), e.getZ(), 50, 0.4, 0.6, 0.4, 0.2);
             world.playSound(null, e.getX(), e.getY(), e.getZ(), SoundEvents.BLOCK_AMETHYST_BLOCK_BREAK, SoundCategory.HOSTILE, 1.0f, 0.6f);
             if (old != null) {
-                e.removeCommandTag(old);
+                e.removeScoreboardTag(old);
             }
             e.kill();                                           // обычная смерть: лут и опыт по таблице, один раз
             return;
         }
         if (old != null) {
-            e.removeCommandTag(old);
+            e.removeScoreboardTag(old);
         }
         e.addCommandTag(PREFIX + seconds);
         if (seconds < STAGE1) {

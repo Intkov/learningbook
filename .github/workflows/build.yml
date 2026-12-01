@@ -24,6 +24,8 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          JAR=$(ls build/libs/learningbook-1.1.0.jar)
-          gh release delete v1.1.0 --yes --cleanup-tag || true
-          gh release create v1.1.0 "$JAR" --title "Learning Book 1.1.0" --notes "Fabric 1.20.1 build"
+          VER=$(grep '^mod_version' gradle.properties | cut -d= -f2 | tr -d '[:space:]')
+          JAR="build/libs/learningbook-$VER.jar"
+          test -f "$JAR"
+          gh release delete "v$VER" --yes --cleanup-tag || true
+          gh release create "v$VER" "$JAR" --title "Learning Book $VER" --notes-file <(awk -v v="## $VER " 'index($0,v)==1{f=1;print;next} /^## /{f=0} f' CHANGELOG.md)

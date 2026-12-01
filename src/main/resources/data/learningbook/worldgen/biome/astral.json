@@ -48,7 +48,9 @@
   "carvers": {},
   "features": [
     [],
-    [],
+    [
+      "learningbook:astral_pond"
+    ],
     [],
     [],
     [],

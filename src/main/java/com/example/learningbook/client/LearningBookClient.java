@@ -28,6 +28,9 @@ public class LearningBookClient implements ClientModInitializer {
         EntityRendererRegistry.register(LearningBookMod.CRYSTAL_ARROW_ENTITY, CrystalArrowRenderer::new);
         EntityRendererRegistry.register(LearningBookMod.ASTRAL_STALKER, AstralStalkerRenderer::new);
         EntityRendererRegistry.register(LearningBookMod.ASTRAL_ARCHER, AstralArcherRenderer::new);
+        net.fabricmc.fabric.api.client.rendering.v1.EntityModelLayerRegistry.registerModelLayer(
+            com.example.learningbook.client.render.AstralJellyfishModel.LAYER, com.example.learningbook.client.render.AstralJellyfishModel::getTexturedModelData);
+        EntityRendererRegistry.register(LearningBookMod.ASTRAL_JELLYFISH, com.example.learningbook.client.render.AstralJellyfishRenderer::new);
 
         // Анимация натяжения кристального лука (как у ванильного).
         ModelPredicateProviderRegistry.register(LearningBookMod.CRYSTAL_BOW, new Identifier("pull"), (stack, world, entity, seed) -> {

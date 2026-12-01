@@ -24,7 +24,14 @@
       }
     ],
     "creature": [],
-    "ambient": [],
+    "ambient": [
+      {
+        "type": "learningbook:astral_jellyfish",
+        "weight": 30,
+        "minCount": 1,
+        "maxCount": 3
+      }
+    ],
     "axolotls": [],
     "underground_water_creature": [],
     "water_creature": [],

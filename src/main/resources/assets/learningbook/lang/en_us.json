@@ -75,6 +75,8 @@
  "entity.learningbook.astral_archer": "Astral Archer",
  "item.learningbook.astral_jellyfish_spawn_egg": "Astral Jellyfish Spawn Egg",
  "entity.learningbook.astral_jellyfish": "Astral Jellyfish",
+ "item.learningbook.astral_wisp_spawn_egg": "Astral Wisp Spawn Egg",
+ "entity.learningbook.astral_wisp": "Astral Wisp",
  "entity.learningbook.crystal_arrow": "Crystal Arrow",
  "enchantment.learningbook.weak_vampirism": "Weak Vampirism",
  "advancement.learningbook.root.title": "Book of Studies",

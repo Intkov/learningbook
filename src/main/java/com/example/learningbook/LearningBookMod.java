@@ -91,6 +91,12 @@ implements ModInitializer {
         .dimensions(EntityDimensions.fixed(0.9f, 1.4f)).trackRangeChunks(8)
         .spawnRestriction(SpawnRestriction.Location.NO_RESTRICTIONS, Heightmap.Type.MOTION_BLOCKING, (type, world, reason, pos, random) -> world.getBlockState(pos).isAir())
         .defaultAttributes(com.example.learningbook.entity.AstralJellyfishEntity::createAttributes).build();
+    public static final EntityType<com.example.learningbook.entity.AstralWispEntity> ASTRAL_WISP = FabricEntityTypeBuilder.<com.example.learningbook.entity.AstralWispEntity>createMob()
+        .spawnGroup(SpawnGroup.AMBIENT).entityFactory(com.example.learningbook.entity.AstralWispEntity::new)
+        .dimensions(EntityDimensions.fixed(0.4f, 0.4f)).trackRangeChunks(8)
+        .spawnRestriction(SpawnRestriction.Location.NO_RESTRICTIONS, Heightmap.Type.MOTION_BLOCKING, (type, world, reason, pos, random) -> world.getBlockState(pos).isAir())
+        .defaultAttributes(com.example.learningbook.entity.AstralWispEntity::createAttributes).build();
+    public static final Item ASTRAL_WISP_EGG = new SpawnEggItem(ASTRAL_WISP, 0xF5E27A, 0xE070FF, new Item.Settings());
     public static final Item ASTRAL_JELLYFISH_EGG = new SpawnEggItem(ASTRAL_JELLYFISH, 0x2C1D5A, 0xE070FF, new Item.Settings());
     public static final Item ASTRAL_STALKER_EGG = new SpawnEggItem(ASTRAL_STALKER, 0x1B1233, 0x8E5CFF, new Item.Settings());
     public static final Item ASTRAL_ARCHER_EGG = new SpawnEggItem(ASTRAL_ARCHER, 0x1B1233, 0x4FB8FF, new Item.Settings());
@@ -125,6 +131,8 @@ implements ModInitializer {
         Registry.register(Registries.ENTITY_TYPE, id("astral_archer"), ASTRAL_ARCHER);
         Registry.register(Registries.ENTITY_TYPE, id("astral_jellyfish"), ASTRAL_JELLYFISH);
         Registry.register(Registries.ITEM, id("astral_jellyfish_spawn_egg"), ASTRAL_JELLYFISH_EGG);
+        Registry.register(Registries.ENTITY_TYPE, id("astral_wisp"), ASTRAL_WISP);
+        Registry.register(Registries.ITEM, id("astral_wisp_spawn_egg"), ASTRAL_WISP_EGG);
         Registry.register(Registries.ITEM, id("astral_stalker_spawn_egg"), ASTRAL_STALKER_EGG);
         Registry.register(Registries.ITEM, id("astral_archer_spawn_egg"), ASTRAL_ARCHER_EGG);
         Registry.register(Registries.ENCHANTMENT, id("weak_vampirism"), WEAK_VAMPIRISM);
@@ -207,6 +215,7 @@ implements ModInitializer {
             output.add((ItemConvertible)ASTRAL_STALKER_EGG);
             output.add((ItemConvertible)ASTRAL_ARCHER_EGG);
             output.add((ItemConvertible)ASTRAL_JELLYFISH_EGG);
+            output.add((ItemConvertible)ASTRAL_WISP_EGG);
             output.add(net.minecraft.item.EnchantedBookItem.forEnchantment(new net.minecraft.enchantment.EnchantmentLevelEntry(WEAK_VAMPIRISM, 1)));
         }).build();
         ASTRAL_PORTAL = new AstralPortalBlock(AbstractBlock.Settings.create().mapColor(MapColor.PURPLE).noCollision().strength(-1.0f, 3600000.0f).luminance(state -> 11).dropsNothing().nonOpaque().pistonBehavior(PistonBehavior.BLOCK));

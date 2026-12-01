@@ -5,14 +5,14 @@ import com.example.learningbook.entity.AstralStalkerEntity;
 import net.minecraft.client.render.entity.BipedEntityRenderer;
 import net.minecraft.client.render.entity.EntityRendererFactory;
 import net.minecraft.client.render.entity.model.EntityModelLayers;
-import net.minecraft.client.render.entity.model.ZombieEntityModel;
+import net.minecraft.client.render.entity.model.BipedEntityModel;
 import net.minecraft.util.Identifier;
 
-public class AstralStalkerRenderer extends BipedEntityRenderer<AstralStalkerEntity, ZombieEntityModel<AstralStalkerEntity>> {
+public class AstralStalkerRenderer extends BipedEntityRenderer<AstralStalkerEntity, BipedEntityModel<AstralStalkerEntity>> {
     private static final Identifier TEXTURE = LearningBookMod.id("textures/entity/astral_stalker.png");
 
     public AstralStalkerRenderer(EntityRendererFactory.Context ctx) {
-        super(ctx, new ZombieEntityModel<>(ctx.getPart(EntityModelLayers.ZOMBIE)), 0.5f);
+        super(ctx, new BipedEntityModel<>(ctx.getPart(EntityModelLayers.ZOMBIE)), 0.5f);
     }
 
     @Override

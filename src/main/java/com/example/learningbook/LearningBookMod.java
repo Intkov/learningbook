@@ -106,7 +106,8 @@ implements ModInitializer {
         PORTAL_PEDESTAL_BE = (BlockEntityType)Registry.register((Registry)Registries.BLOCK_ENTITY_TYPE, (Identifier)LearningBookMod.id("portal_pedestal"), BlockEntityType.Builder.create(PortalPedestalBlockEntity::new, (Block[])new Block[]{PORTAL_PEDESTAL}).build(null));
         Registry.register((Registry)Registries.ITEM_GROUP, (Identifier)LearningBookMod.id("main"), TAB);
         LearningBookMod.registerShardLoot();
-        FALLEN_STAR_PIECE = (StructurePieceType)Registry.register((Registry)Registries.STRUCTURE_PIECE, (Identifier)LearningBookMod.id("fallen_star_piece"), FallenStarPiece::new);
+        StructurePieceType pieceType = FallenStarPiece::new;
+        FALLEN_STAR_PIECE = (StructurePieceType)Registry.register((Registry)Registries.STRUCTURE_PIECE, (Identifier)LearningBookMod.id("fallen_star_piece"), pieceType);
         StructureType type = () -> FallenStarStructure.CODEC;
         FALLEN_STAR_TYPE = (StructureType)Registry.register((Registry)Registries.STRUCTURE_TYPE, (Identifier)LearningBookMod.id("fallen_star"), type);
         Registry.register(Registries.ITEM, id("crystal_sword"), CRYSTAL_SWORD);

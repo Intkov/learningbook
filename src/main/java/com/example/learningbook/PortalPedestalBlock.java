@@ -96,12 +96,12 @@ implements BlockEntityProvider {
         int expected = pedestal.getPlaced() + 1;
         if (shard != expected) {
             serverPlayer.sendMessage((Text)Text.translatable((String)"message.learningbook.wrong_order", (Object[])new Object[]{expected}), true);
-            level.playSound(null, pos, (SoundEvent)SoundEvents.ENTITY_VILLAGER_NO.value(), SoundCategory.BLOCKS, 1.0f, 0.6f);
+            level.playSound(null, pos, SoundEvents.ENTITY_VILLAGER_NO, SoundCategory.BLOCKS, 1.0f, 0.6f);
             return ActionResult.CONSUME;
         }
         if (!Research.studied(serverPlayer, shard + 1)) {
             serverPlayer.sendMessage((Text)Text.translatable((String)"message.learningbook.not_studied"), true);
-            level.playSound(null, pos, (SoundEvent)SoundEvents.ENTITY_VILLAGER_NO.value(), SoundCategory.BLOCKS, 1.0f, 0.6f);
+            level.playSound(null, pos, SoundEvents.ENTITY_VILLAGER_NO, SoundCategory.BLOCKS, 1.0f, 0.6f);
             return ActionResult.CONSUME;
         }
         if (!player.getAbilities().creativeMode) {

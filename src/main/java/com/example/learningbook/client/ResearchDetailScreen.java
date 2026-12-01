@@ -80,7 +80,7 @@ extends Screen {
         this.ph = Math.min(this.height - 20, 240);
         this.px = (this.width - this.pw) / 2;
         this.py = (this.height - this.ph) / 2;
-        this.studyButton = (ButtonWidget)this.addDrawableChild((Element)ButtonWidget.builder((Text)Text.translatable((String)"gui.learningbook.study"), b -> {
+        this.studyButton = (ButtonWidget)this.addDrawableChild(ButtonWidget.builder((Text)Text.translatable((String)"gui.learningbook.study"), b -> {
             PacketByteBuf buf = PacketByteBufs.create();
             buf.writeInt(this.number);
             ClientPlayNetworking.send((Identifier)Research.STUDY, (PacketByteBuf)buf);

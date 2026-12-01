@@ -59,7 +59,7 @@ extends Screen {
         gg.fill(this.px, this.py, this.px + this.pw, this.py + this.ph, -1879048192);
         gg.drawCenteredTextWithShadow(this.textRenderer, this.title, this.width / 2, this.py + 14, 16769658);
         gg.drawTexture(this.icon, this.width / 2 - 28, this.py + 40, 56, 56, 0.0f, 0.0f, 36, 36, 36, 36);
-        List lines = this.textRenderer.wrapLines(StringVisitable.plain((String)Text.translatable((String)"gui.learningbook.empty_section").getString()), this.pw - 60);
+        List<OrderedText> lines = this.textRenderer.wrapLines(StringVisitable.plain((String)Text.translatable((String)"gui.learningbook.empty_section").getString()), this.pw - 60);
         int y = this.py + 112;
         for (OrderedText line : lines) {
             gg.drawText(this.textRenderer, line, this.width / 2 - this.textRenderer.getWidth(line) / 2, y, 0xBBBBBB, false);
